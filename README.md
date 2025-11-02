@@ -108,15 +108,6 @@ To add support for a new bank:
 
 - Only works with text-based PDFs (not scanned images)
 - Bank-specific layout changes may require regex updates
-- Multi-page statements may produce multiple results
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-MIT License
 
 ## Author
 
