@@ -14,7 +14,7 @@ Extracts 5 key details from credit card statements:
 
 ## Supported Banks
 
-- ✅ Bank of America(Citi Bank)
+- ✅ Citi Bank
 - ✅ ICICI Bank
 - ✅ IDFC FIRST Bank
 - ✅ CFPB Sample Statements
@@ -29,7 +29,7 @@ pip install pdfplumber
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/credit_card_parser.git
+git clone https://github.com/PragyaGhosh79/credit_card_parser.git
 cd credit_card_parser
 ```
 
